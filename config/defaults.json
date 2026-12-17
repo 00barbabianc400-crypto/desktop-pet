@@ -1,0 +1,10 @@
+{
+  "name": "Micio", "size": 75, "speed": 100, "personality": "Curioso",
+  "energy": 60, "curiosity": 85, "affection": 65, "frequency": 60, "sleepiness": 40, "mischief": 30,
+  "mouse": true, "windows": true, "scratch": true, "climb": true,
+  "watch": 5, "approach": 10, "attention": 20, "rest": 60, "sleep": 120,
+  "radius": 460, "chase_chance": 35, "cooldown": 18,
+  "startup": false, "topmost": true, "passthrough": false, "multi": true,
+  "fullscreen": true, "eco": false, "focus": false,
+  "audio": false, "volume": 25, "meow": true, "purr": true
+}
